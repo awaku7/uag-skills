@@ -1,0 +1,6 @@
+name: uag-skills
+version: 0.1.0
+description: A collection of skills for UAG (agentcli) and other APM-compatible agents.
+includes: auto
+author: awaku7
+license: Apache-2.0
